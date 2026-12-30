@@ -10,5 +10,7 @@ src/
 │   └── Product.jsx
 ├── 04-USESTATE/
 │   └── Counter.jsx
-└── 05-INCREMENT DECREMENT/
-    └── IncrementDecrement.jsx
+├── 05-INCREMENT DECREMENT/
+│   └── IncrementDecrement.jsx
+└── 06-CONDITIONAL-RENDERING/
+    └── ShowHide.jsx
